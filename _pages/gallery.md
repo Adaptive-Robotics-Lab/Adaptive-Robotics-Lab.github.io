@@ -19,6 +19,10 @@ gallery:
     alt: Lab dinner gathering around hot pot
   - image: IMG_2609.png
     alt: Lab members enjoying dinner together
+  - image: IMG_26_10_08.png
+    alt: Adaptive Robotics Lab members sharing a meal
+  - image: IMG_1250.jpg
+    alt: Adaptive Robotics Lab members gathering for a holiday dinner
 ---
 
 <div class="lab-gallery" aria-label="Adaptive Robotics Lab photo gallery">
