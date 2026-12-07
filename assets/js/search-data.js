@@ -39,7 +39,7 @@ ninja.data = [{
           },
         },{id: "nav-teaching",
           title: "Teaching",
-          description: "Underconstruction.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
@@ -49,6 +49,12 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-prof-yifan-zhu-gave-a-talk-at-the-utah-robotics-seminar",
           title: 'Prof. Yifan Zhu gave a talk at the Utah Robotics Seminar!',
+          description: "",
+          section: "News",},{id: "news-we-have-a-few-new-graduate-students-interns-starting-this-fall-welcome",
+          title: 'We have a few new graduate students/interns starting this Fall, welcome!',
+          description: "",
+          section: "News",},{id: "news-our-lab-submitted-four-papers-to-robotics-science-and-systems-rss-2027-the-papers-cover-differentiable-simulation-contact-modeling-inverse-optimal-control-and-agentic-robotics-congratulations-to-all-the-students-who-contributed",
+          title: 'Our lab submitted four papers to Robotics: Science and Systems (RSS) 2027. The...',
           description: "",
           section: "News",},{
         id: 'social-rss',
