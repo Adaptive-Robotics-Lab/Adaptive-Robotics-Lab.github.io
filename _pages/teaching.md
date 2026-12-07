@@ -2,8 +2,9 @@
 layout: page
 permalink: /teaching/
 title: Teaching
-description: Underconstruction.
 nav: true
 nav_order: 6
-show_page_title: false
 ---
+
+- **Fall 2026** — CS 515, Advanced Computer Vision
+- **Spring 2026** — CS 494, Introduction to Robotics
