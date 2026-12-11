@@ -23,11 +23,16 @@ gallery:
     alt: Adaptive Robotics Lab members sharing a meal
   - image: IMG_1250.jpg
     alt: Adaptive Robotics Lab members gathering for a holiday dinner
+  - image: lab_dinner_2026_12.png
+    alt: Lab members sharing dinner at a restaurant
+    portrait: true
 ---
 
 <div class="lab-gallery" aria-label="Adaptive Robotics Lab photo gallery">
   {% for photo in page.gallery %}
     {% capture photo_path %}/assets/img/Gallery/{{ photo.image }}{% endcapture %}
-    {% include figure.liquid path=photo_path alt=photo.alt class="lab-gallery-image" zoomable=true sizes="(max-width: 575px) 95vw, 440px" %}
+    {% assign photo_class = 'lab-gallery-image' %}
+    {% if photo.portrait %}{% assign photo_class = 'lab-gallery-image lab-gallery-image--portrait' %}{% endif %}
+    {% include figure.liquid path=photo_path alt=photo.alt class=photo_class zoomable=true sizes="(max-width: 575px) 95vw, 440px" %}
   {% endfor %}
 </div>

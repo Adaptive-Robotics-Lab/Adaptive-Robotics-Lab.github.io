@@ -389,6 +389,10 @@ ul.task-list input[type="checkbox"] {
     cursor: zoom-in;
     object-fit: cover;
   }
+
+  > figure:has(.lab-gallery-image--portrait) {
+    aspect-ratio: 3 / 4;
+  }
 }
 
 @media (max-width: 575.98px) {

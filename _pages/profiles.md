@@ -55,6 +55,17 @@ profiles:
     image: Zofie.png
     email: zchris2@uic.edu
 
+  - name: Hao Zhou
+    role: PhD Student
+    section: phd
+    image: hao_zhou.jpeg
+    email: hzhou134@uic.edu
+    links:
+      - icon: fas fa-globe
+        url: https://haozhou000.github.io/
+      - icon: ai ai-google-scholar
+        url: https://scholar.google.com/citations?user=vaHqJOkAAAAJ&hl=en
+
   - name: Trong Gia Hung Nguyen
     role: MS/Undergraduate Student
     section: ms_undergraduate
