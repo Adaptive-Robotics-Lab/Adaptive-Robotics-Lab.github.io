@@ -31,8 +31,8 @@ gallery:
 <div class="lab-gallery" aria-label="Adaptive Robotics Lab photo gallery">
   {% for photo in page.gallery %}
     {% capture photo_path %}/assets/img/Gallery/{{ photo.image }}{% endcapture %}
-    {% assign photo_class = 'lab-gallery-image' %}
-    {% if photo.portrait %}{% assign photo_class = 'lab-gallery-image lab-gallery-image--portrait' %}{% endif %}
-    {% include figure.liquid path=photo_path alt=photo.alt class=photo_class zoomable=true sizes="(max-width: 575px) 95vw, 440px" %}
+    {% assign figure_class = '' %}
+    {% if photo.portrait %}{% assign figure_class = 'lab-gallery-portrait' %}{% endif %}
+    {% include figure.liquid path=photo_path alt=photo.alt class="lab-gallery-image" figure_class=figure_class zoomable=true sizes="(max-width: 575px) 95vw, 440px" %}
   {% endfor %}
 </div>

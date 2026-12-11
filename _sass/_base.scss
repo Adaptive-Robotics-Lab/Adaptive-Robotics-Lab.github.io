@@ -390,7 +390,7 @@ ul.task-list input[type="checkbox"] {
     object-fit: cover;
   }
 
-  > figure:has(.lab-gallery-image--portrait) {
+  > figure.lab-gallery-portrait {
     aspect-ratio: 3 / 4;
   }
 }
